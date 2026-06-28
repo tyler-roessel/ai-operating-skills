@@ -4,7 +4,7 @@ Reusable operating skills for AI-assisted GTM, research, CRM, founder-ops, and w
 
 These are not private prompts and they do not require environment variables, credentials, or live integrations. They are usable skill files: each skill includes trigger conditions, inputs, workflow steps, output contracts, and guardrails.
 
-## Skill Index
+## Featured Skill Index
 
 | Skill | Description | Output |
 |---|---|---|
@@ -15,6 +15,29 @@ These are not private prompts and they do not require environment variables, cre
 | [CRM Handoff](skill-packs/crm-handoff/SKILL.md) | Converts client communication into structured CRM updates, follow-ups, account memory, and team handoffs. | CRM note, suggested field updates, follow-up task, owner routing. |
 | [Founder Brief](skill-packs/founder-brief/SKILL.md) | Condenses company chat, updates, and operating context into founder-ready briefs. | Founder summary, decisions, risks, blockers, open questions, next actions. |
 | [Decision Review](skill-packs/decision-review/SKILL.md) | Compares evidence, constraints, owners, and timing before recommending the next operating move. | Decision summary, constraint map, evidence review, recommendation, uncertainty notes. |
+
+## Full Skill Library
+
+| Skill | Description |
+|---|---|
+| [Source Registry](skill-packs/source-registry/SKILL.md) | Defines approved sources for each vertical or workflow. |
+| [Source Scraping](skill-packs/source-scraping/SKILL.md) | Pulls public evidence from approved sources while preserving provenance. |
+| [Context Intake](skill-packs/context-intake/SKILL.md) | Converts messy names, URLs, notes, snippets, and metadata into structured review records. |
+| [Dedupe And History](skill-packs/dedupe-history/SKILL.md) | Prevents repeated records while preserving useful source and scan history. |
+| [Identity Review Assist](skill-packs/identity-review-assist/SKILL.md) | Checks whether an entity is real and correctly matched before enrichment. |
+| [Enrichment](skill-packs/enrichment/SKILL.md) | Adds context, fit signals, evidence-backed claims, and risks to confirmed records. |
+| [Scoring And Prioritization](skill-packs/scoring-prioritization/SKILL.md) | Turns evidence into priority, fit, route, and review decisions. |
+| [Draft Preparation](skill-packs/draft-preparation/SKILL.md) | Produces evidence-grounded drafts without sending anything. |
+| [Draft Quality Review](skill-packs/draft-quality-review/SKILL.md) | Reviews drafts for supported claims, weak reasoning, and approval readiness. |
+| [CRM Handoff Validation](skill-packs/crm-handoff-validation/SKILL.md) | Validates approval gates and required fields before downstream CRM sync. |
+| [MCP Tool-Call Wrapping](skill-packs/mcp-tool-call-wrapping/SKILL.md) | Wraps approved payloads for connector-style execution without bypassing gates. |
+| [Sync Reconciliation](skill-packs/sync-reconciliation/SKILL.md) | Compares review-state records against downstream state before live writes. |
+| [Structured Logging](skill-packs/structured-logging/SKILL.md) | Records workflow actions and decisions in auditable machine-readable form. |
+| [Reporting And Digesting](skill-packs/reporting-digesting/SKILL.md) | Turns raw run output into operator-ready summaries and exception reports. |
+| [Context Filing](skill-packs/context-filing/SKILL.md) | Files notes, lessons, and decisions into the smallest correct source of truth. |
+| [Secret-Safe Handoff](skill-packs/secret-safe-handoff/SKILL.md) | Produces setup or review packets without exposing credentials. |
+| [No-Send Boundary](skill-packs/no-send-boundary/SKILL.md) | Keeps drafting separate from outbound transmission and approval. |
+| [Control Surface](skill-packs/control-surface/SKILL.md) | Defines safer interfaces for previewing, reviewing, and triggering automation. |
 
 ## Operating Model
 
