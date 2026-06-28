@@ -1,0 +1,12 @@
+{
+  "signal_summary": "Company is hiring for revenue operations and GTM systems roles.",
+  "source_name": "Public careers page",
+  "source_url": "https://example-company.test/careers",
+  "observed_change": "Two new GTM operations roles appeared in the last scan window.",
+  "signal_type": "hiring",
+  "matched_criteria": ["GTM systems", "revenue operations", "workflow ownership"],
+  "confidence": "medium",
+  "review_queue": "opportunity_discovery",
+  "why_it_matters": "Hiring suggests active investment in revenue systems and possible need for workflow/process support.",
+  "next_action": "Route to identity review before enrichment."
+}

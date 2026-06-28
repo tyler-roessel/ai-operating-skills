@@ -1,0 +1,21 @@
+{
+  "account": "ExampleCo",
+  "crm_note": "Client asked for implementation timing, integration ownership, and proof from similar workflows.",
+  "suggested_field_updates": [
+    {
+      "field": "stage",
+      "value": "technical_review",
+      "reason": "Client requested integration details and implementation timing."
+    }
+  ],
+  "follow_up_tasks": [
+    {
+      "owner": "sales",
+      "task": "Send integration summary and schedule technical review."
+    }
+  ],
+  "owner_routing": "sales",
+  "source_context": ["call summary", "follow-up email"],
+  "review_required": true,
+  "write_recommendation": "ready_for_review"
+}
